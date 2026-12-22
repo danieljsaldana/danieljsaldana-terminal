@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest 
     steps:
       - name: "☁️ checkout repository"
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Version Increment
         id: version
@@ -23,7 +23,7 @@ jobs:
         
       - name: Create Pull Request
         id: cpr
-        uses: peter-evans/create-pull-request@v4
+        uses: peter-evans/create-pull-request@v8
         with:
           commit-message: Create pull request
           committer: ${{ github.actor }} <${{ github.actor }}@users.noreply.github.com>
